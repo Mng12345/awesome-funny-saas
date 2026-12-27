@@ -45,6 +45,7 @@
 | Tool | What it does | Link |
 |------|--------------|------|
 | (Reserved) | — | — |
+| LobbyClip | Two-photo Hotel Lobby-style duo clips; paid MP4 exports with a limited one-lifetime Google-account video trial. | [lobbyclip.com](https://www.lobbyclip.com/) |
 
 ---
 
